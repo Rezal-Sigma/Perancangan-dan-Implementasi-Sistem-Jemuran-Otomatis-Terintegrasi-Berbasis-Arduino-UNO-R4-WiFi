@@ -94,14 +94,13 @@ Contoh respons `/data`:
 ## Struktur Repository
 
 ```
-jemuran-otomatis/
-├── README.md
-├── jemuran/
-│   └── jemuran.ino
-└── docs/
-    ├── skema_rangkaian.png
-    ├── diagram_blok.png
-    └── flowchart.png
+README.md
+jemuran/
+└── jemuran.ino
+docs/
+├── skema_rangkaian.png
+├── diagram_blok.png
+└── flowchart.png
 ```
 
 ## Keterbatasan yang Diketahui
