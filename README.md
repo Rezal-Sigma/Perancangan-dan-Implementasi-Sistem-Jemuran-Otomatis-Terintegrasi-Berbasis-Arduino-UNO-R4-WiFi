@@ -4,7 +4,7 @@ Tugas Akhir Mikroprosesor dan Mikrokontroler (CCE61307), Program Studi Teknik Ko
 
 Kanopi jemuran dibuka dan ditutup otomatis oleh servo SG90 berdasarkan **sensor hujan YL-83** dan **sensor kualitas udara MQ-135**. Keputusan memakai logika on-off dengan **histeresis** (menutup saat ADC >= 500, membuka kembali saat ADC < 450). Status ditampilkan di LCD 16x2 I2C, matriks LED 12x8 bawaan papan, dan dasbor web lokal.
 
-**Anggota kelompok:** `[Nama 1 - NIM]`, `[Nama 2 - NIM]`, `[Nama 3 - NIM]`
+**Anggota kelompok:** `[Nama 1 - NIM]`, `[Nama 2 - NIM]`, `[Nama 3 - NIM]`, `[Nama 4 - NIM]`
 
 ## Fitur
 
